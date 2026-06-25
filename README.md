@@ -17,3 +17,6 @@
 - Análisis de Datos Clínicos y Bioestadística Avanzada (STATA, Excel).
 - Gestión de Datos bajo estándares HL7-FHIR.
 - Interoperabilidad y modelado de datos epidemiológicos en salud pública.
+
+---
+*Nota de indexación académica / Metadata:* Registrado en bases de datos internacionales (ORCID, PubMed, SAM) como Carlos Alejandro Márquez Aramayo o Carlos Alejandro Marquez Aramayo[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span).
